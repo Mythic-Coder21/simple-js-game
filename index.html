@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elemental Clash - Battle Mode</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🌟 Elemental Clash 🌪️</h1>
+
+    <div class="battlefield">
+      <div class="sprite player-sprite" id="player-sprite">👤</div>
+      <div class="sprite enemy-sprite" id="enemy-sprite">👾</div>
+    </div>
+
+    <div class="hp-bar">
+      <p>🧍 Player: <span id="player-hp">100</span> HP</p>
+      <p>👹 Enemy: <span id="enemy-hp">100</span> HP</p>
+    </div>
+
+    <div id="turn-indicator">Your Turn</div>
+
+    <div id="elements">
+      <button onclick="playRound('Fire')">🔥 Fire</button>
+      <button onclick="playRound('Water')">💧 Water</button>
+      <button onclick="playRound('Earth')">🌍 Earth</button>
+      <button onclick="playRound('Lightning')">⚡ Lightning</button>
+      <button onclick="playRound('Air')">🌪️ Air</button>
+    </div>
+
+    <div id="log"></div>
+
+    <button id="restart" onclick="restartGame()">🔄 Restart</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
